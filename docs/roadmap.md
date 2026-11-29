@@ -12,11 +12,15 @@ Audit result: [Integration and source audit](integration-audit-2026-11-29.md). R
 
 ## Slice 1: Executable simulation core
 
-- Define versioned scenario/state/action schemas, seed policy, rule interface, event log, checksums, replay.
-- Implement one minimal programmed aerial combat scenario (or similarly small deterministic turn case).
-- Unit and property tests for legal action validation, deterministic replay, state invariants.
-- Headless batch command with reference, weak, and idle policies; report sample count, wins, duration, and seed distribution.
-- Windows batch launcher for routine use.
+- [x] Initial C# state/order contract, seeded rules, event log, checksums and sample replay (in-memory, no persisted order log yet).
+- [x] Minimal programmed aerial combat sample with simultaneous orders.
+- [x] Dependency-free self-test source for legal actions, same-seed replay and invariants.
+- [x] Headless run/batch/replay CLI and Windows launch/verification scripts.
+- [ ] **Run .NET build and tests** on SDK-equipped Windows machine; no SDK available in current runner.
+- [ ] Add durable scenario/order files with versioned replay input.
+- [ ] Add reference/weak/idle policies, aggregated outcomes, cancellation and batch progress.
+
+See [slice 1 simulator notes](slice1-simulation.md). This is a partial implementation, not an accepted completed slice.
 
 ## Slice 2: Model routing foundation
 
@@ -44,4 +48,4 @@ Audit result: [Integration and source audit](integration-audit-2026-11-29.md). R
 
 ## Known limitations
 
-Research, code-level integration audit, planning and repository bootstrap are complete. No executable simulator, model connector, budget enforcement, Windows launcher, or UI is implemented yet.
+Research and integration audit are complete. A C# simulation prototype, CLI, self-test harness, and Windows launch scripts are committed to dev, but have not been compiled or run here. No provider connector, budget enforcement, GUI, or Godot renderer is implemented yet.
