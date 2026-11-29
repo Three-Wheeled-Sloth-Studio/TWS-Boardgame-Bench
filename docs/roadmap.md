@@ -22,6 +22,16 @@ Audit result: [Integration and source audit](integration-audit-2026-11-29.md). R
 
 See [slice 1 simulator notes](slice1-simulation.md). This is a partial implementation, not an accepted completed slice.
 
+## Guided ideation and requirements (first-class product workflow)
+
+- [x] Specify template entry points, active user interview, ambiguity/tension detection, explicit decisions, persistence and review gates.
+- [ ] Add an ideation design store and revisioned vision/rules/decision/issue contracts.
+- [ ] Build an interview loop with guided alternatives, defer/revise/accept, save and resume.
+- [ ] Add explicit contradiction and tension review with design-to-test traceability.
+- [ ] Produce user-approved implementation briefs and use simulation feedback to reopen design questions.
+
+See [guided ideation specification](guided-ideation.md). Not yet implemented. This can progress as a separate slice after initial simulator QA.
+
 ## Slice 2: Model routing foundation
 
 - Detect Codex CLI auth mode safely via supported status/config surfaces, Ollama, and LM Studio; do not expose credentials.
