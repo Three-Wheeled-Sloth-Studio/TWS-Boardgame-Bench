@@ -4,8 +4,11 @@
 
 - [x] Initialize public repository and dev branch.
 - [x] Record scope, architectural boundaries, model routing, and spend controls.
-- [ ] Audit relevant OpenGame source and its dependencies/licenses, not a fork.
-- [ ] Inspect TWS Model Library interface and existing Godot/boardgame repositories before choosing adapters.
+- [x] Audit relevant OpenGame source, schemas, runtime architecture and top-level licensing (file-level dependency/asset review remains open if code is copied).
+- [x] Inspect TWS Model Library dev HTTP/MCP inventory implementation and Parchment Worlds project ownership boundaries. No existing Godot boardgame runtime was verified. See integration audit.
+- [ ] Validate .NET/Godot runtime compatibility and choose a target framework on the actual Windows development machine.
+
+Audit result: [Integration and source audit](integration-audit-2026-11-29.md). Recommended first executable implementation uses a pure C#/.NET core, CLI simulator and optional Godot view. Model Library is not yet a model-quality registry.
 
 ## Slice 1: Executable simulation core
 
@@ -41,4 +44,4 @@
 
 ## Known limitations
 
-Only research/planning and repository bootstrap are complete. No executable simulator, model connector, budget enforcement, Windows launcher, or UI is implemented yet.
+Research, code-level integration audit, planning and repository bootstrap are complete. No executable simulator, model connector, budget enforcement, Windows launcher, or UI is implemented yet.
