@@ -3,7 +3,8 @@
 Apply the Three-Wheeled Sloth Studio development standards.
 
 - Active development on `dev` only; `main` is stable. No feature branches. Promote only after explicit approval and QA.
-- Read `docs/architecture.md`, `docs/model-routing.md`, and `docs/roadmap.md` before implementing related functionality.
+- Read `docs/architecture.md`, `docs/guided-ideation.md`, `docs/model-routing.md`, and `docs/roadmap.md` before implementing related functionality.
+- Treat guided ideation as first-class: interview the user, surface ambiguity and design tensions, preserve revisions, and never convert assistant proposals into accepted rules without explicit user approval.
 - Preserve deterministic game rules independent of rendering, agent tooling, and inference providers.
 - Make game state serializable, versioned, seeded, replayable, and validatable. No unvalidated LLM output may modify authoritative game state.
 - LLMs serve development workflows. Do not add in-game generative-LLM dependencies without explicit scope approval. Small local classifiers are an optional exception.
