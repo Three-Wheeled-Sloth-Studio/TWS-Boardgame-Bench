@@ -14,7 +14,8 @@ Internal Three-Wheeled Sloth Studio workbench for building, testing, and balanci
 
 - `main`: stable and reviewed.
 - `dev`: active application development; no feature branches.
-- No runtime or provider integrations are implemented yet.
+- The sample simulation runtime exists on dev; no model-provider, Godot, or UI integrations are implemented yet.
+- Product naming is deferred. Keep TWS Boardgame Bench until explicitly decided.
 
 ## First simulation prototype (dev)
 
@@ -22,6 +23,7 @@ The `dev` branch contains a dependency-free .NET 8 simulation core, headless CLI
 
 - Double-click `scripts/verify-bench.bat` on Windows to build, self-test, and check replay.
 - Use `scripts/launch-bench.bat run 12345 8` for one JSON simulation, or `batch 100 8 12345` for 100 runs.
-- Read [slice 1 notes](docs/slice1-simulation.md), [architecture](docs/architecture.md), and [roadmap](docs/roadmap.md).
+- Read [slice 1 notes](docs/slice1-simulation.md), [guided ideation specification](docs/guided-ideation.md), [architecture](docs/architecture.md), and [roadmap](docs/roadmap.md).
+- **Next session:** start with the [November 29 handoff](docs/HANDOFF-2026-11-29.md).
 
 No LLM provider or paid API is called by this prototype. Build and Windows QA are pending.
